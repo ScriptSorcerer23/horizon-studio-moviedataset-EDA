@@ -179,7 +179,6 @@ This project is open source and available under the MIT License - see the LICENS
 
 - DataQuest COMSATS 2025 for the hackathon opportunity
 - Horizon Studio for the dataset
-- The Outliers team for collaboration and insights
 
 ## Contact & Feedback
 
